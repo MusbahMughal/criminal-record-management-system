@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CRMS | Dashboard</title>
+  <link rel="stylesheet" href="./dashboard.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet" />
+</head>
+<body class="app-body">
+
+  <!-- ===================== NAVIGATION BAR ===================== -->
+  <nav class="navbar">
+    <div class="nav-brand">
+      <span class="brand-shield small">&#9632;</span>
+      <span class="nav-brand-name">CRMS</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="../Add record/Add_record.html" class="nav-link active">Home</a></li>
+      <li><a href="../Add record/Add_record.html" class="nav-link">Add Record</a></li>
+      <li><a href="../View records/View_records.html" class="nav-link">View Records</a></li>
+      <li><a href="../Search/Search.html" class="nav-link">Search</a></li>
+      <li><a href="../index/index.html" class="nav-link logout">Logout</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===================== MAIN CONTENT ===================== -->
+  <main class="main-content">
+
+    <!-- Welcome banner -->
+    <section class="welcome-banner">
+      <div class="welcome-text">
+        <p class="welcome-greeting">Good Morning,</p>
+        <h1 class="welcome-name">Welcome, Admin</h1>
+        <p class="welcome-desc">Criminal Record Management System &mdash; Command Dashboard</p>
+      </div>
+      <!-- ============================================================
+           DASHBOARD BANNER IMAGE
+           Add your banner/hero image URL in style.css under
+           .welcome-banner { background-image: url('YOUR_IMAGE_URL'); }
+           ============================================================ -->
+      <div class="welcome-badge">SECURE</div>
+    </section>
+
+    <!-- Stat cards row -->
+    <section class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon red">&#9888;</div>
+        <div class="stat-info">
+          <span class="stat-number">1,284</span>
+          <span class="stat-label">Total Records</span>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon amber">&#128269;</div>
+        <div class="stat-info">
+          <span class="stat-number">347</span>
+          <span class="stat-label">Wanted</span>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon green">&#9989;</div>
+        <div class="stat-info">
+          <span class="stat-number">891</span>
+          <span class="stat-label">Arrested</span>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon blue">&#128196;</div>
+        <div class="stat-info">
+          <span class="stat-number">46</span>
+          <span class="stat-label">New This Month</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick-access cards -->
+    <h2 class="section-heading">Quick Actions</h2>
+    <section class="action-grid">
+
+      <a href="add_record.html" class="action-card">
+        <div class="action-icon">&#43;</div>
+        <h3>Add Record</h3>
+        <p>Register a new criminal profile into the system.</p>
+        <span class="action-link">Open &rarr;</span>
+      </a>
+
+      <a href="view_records.html" class="action-card">
+        <div class="action-icon">&#128203;</div>
+        <h3>View Records</h3>
+        <p>Browse and manage all existing criminal records.</p>
+        <span class="action-link">Open &rarr;</span>
+      </a>
+
+      <a href="search.html" class="action-card">
+        <div class="action-icon">&#128269;</div>
+        <h3>Search Criminal</h3>
+        <p>Search by name, CNIC, or crime type quickly.</p>
+        <span class="action-link">Open &rarr;</span>
+      </a>
+
+      <a href="index.html" class="action-card danger-card">
+        <div class="action-icon">&#128682;</div>
+        <h3>Logout</h3>
+        <p>End your session and return to the login screen.</p>
+        <span class="action-link">Logout &rarr;</span>
+      </a>
+
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="app-footer">
+    <p>&copy; 2025 Criminal Record Management System &mdash; All rights reserved. Confidential.</p>
+  </footer>
+
+</body>
+</html>

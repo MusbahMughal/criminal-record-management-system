@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CRMS | Search</title>
+  <link rel="stylesheet" href="./Search.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet" />
+</head>
+<body class="app-body">
+
+  <!-- ===================== NAVIGATION BAR ===================== -->
+  <nav class="navbar">
+    <div class="nav-brand">
+      <span class="brand-shield small">&#9632;</span>
+      <span class="nav-brand-name">CRMS</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="../dashboard/dashboard.html" class="nav-link">Home</a></li>
+      <li><a href="../Add record/Add_record.html" class="nav-link">Add Record</a></li>
+      <li><a href="../View records/View_records.html" class="nav-link">View Records</a></li>
+      <li><a href="../Search/Search.html" class="nav-link active">Search</a></li>
+      <li><a href="../index/index.html" class="nav-link logout">Logout</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===================== MAIN CONTENT ===================== -->
+  <main class="main-content">
+
+    <!-- Page header -->
+    <div class="page-header">
+      <h1 class="page-title">Search Criminal Records</h1>
+      <p class="page-sub">Search by full name, CNIC, or crime type. Results update below.</p>
+    </div>
+
+    <!-- Search form -->
+    <div class="search-card">
+      <form action="#" method="get" class="search-form">
+
+        <!-- Main search input -->
+        <div class="search-bar-wrap">
+          <span class="search-icon">&#128269;</span>
+          <input
+            type="text"
+            name="q"
+            class="search-input"
+            placeholder="Search by name, CNIC, or crime type..."
+          />
+          <button type="submit" class="btn-primary search-submit">Search</button>
+        </div>
+
+        <!-- Filter row -->
+        <div class="filter-row">
+          <div class="form-group sm">
+            <label for="filter-crime">Crime Type</label>
+            <select id="filter-crime" name="crime">
+              <option value="">All</option>
+              <option>Robbery</option>
+              <option>Murder</option>
+              <option>Drug Trafficking</option>
+              <option>Fraud / Cybercrime</option>
+              <option>Kidnapping</option>
+              <option>Assault</option>
+              <option>Terrorism</option>
+            </select>
+          </div>
+          <div class="form-group sm">
+            <label for="filter-status">Status</label>
+            <select id="filter-status" name="status">
+              <option value="">All</option>
+              <option>Wanted</option>
+              <option>Arrested</option>
+              <option>Released</option>
+            </select>
+          </div>
+          <div class="form-group sm">
+            <label for="filter-city">City</label>
+            <input type="text" id="filter-city" name="city" placeholder="e.g. Karachi" />
+          </div>
+          <button type="reset" class="btn-secondary sm-btn">Clear Filters</button>
+        </div>
+
+      </form>
+    </div>
+
+    <!-- ===================== SEARCH RESULTS (STATIC DEMO) ===================== -->
+    <!-- In a real system, these results would be rendered by a server or JS -->
+    <div class="results-section">
+      <div class="results-header">
+        <span class="results-count">3 results found for <em>"Ali"</em></span>
+      </div>
+
+      <!-- Result card 1 -->
+      <div class="result-card">
+        <div class="result-avatar">AH</div>
+        <div class="result-info">
+          <h3 class="result-name">Ali Hassan Khan</h3>
+          <div class="result-meta">
+            <span>CNIC: 42201-1234567-1</span>
+            <span>&bull;</span>
+            <span>Crime: Robbery</span>
+            <span>&bull;</span>
+            <span>Date: 12 Jan 2024</span>
+            <span>&bull;</span>
+            <span>Karachi, Sindh</span>
+          </div>
+        </div>
+        <div class="result-status">
+          <span class="badge wanted">Wanted</span>
+          <a href="#" class="tbl-btn view" style="margin-top:6px;display:inline-block;">View Profile</a>
+        </div>
+      </div>
+
+      <!-- Result card 2 -->
+      <div class="result-card">
+        <div class="result-avatar">AR</div>
+        <div class="result-info">
+          <h3 class="result-name">Ali Raza Siddiqui</h3>
+          <div class="result-meta">
+            <span>CNIC: 42501-8877665-3</span>
+            <span>&bull;</span>
+            <span>Crime: Drug Trafficking</span>
+            <span>&bull;</span>
+            <span>Date: 7 May 2023</span>
+            <span>&bull;</span>
+            <span>Lahore, Punjab</span>
+          </div>
+        </div>
+        <div class="result-status">
+          <span class="badge arrested">Arrested</span>
+          <a href="#" class="tbl-btn view" style="margin-top:6px;display:inline-block;">View Profile</a>
+        </div>
+      </div>
+
+      <!-- Result card 3 -->
+      <div class="result-card">
+        <div class="result-avatar">AM</div>
+        <div class="result-info">
+          <h3 class="result-name">Ali Mehmood Butt</h3>
+          <div class="result-meta">
+            <span>CNIC: 35201-4455667-7</span>
+            <span>&bull;</span>
+            <span>Crime: Fraud / Cybercrime</span>
+            <span>&bull;</span>
+            <span>Date: 22 Oct 2024</span>
+            <span>&bull;</span>
+            <span>Islamabad</span>
+          </div>
+        </div>
+        <div class="result-status">
+          <span class="badge wanted">Wanted</span>
+          <a href="#" class="tbl-btn view" style="margin-top:6px;display:inline-block;">View Profile</a>
+        </div>
+      </div>
+
+    </div>
+    <!-- End search results -->
+
+  </main>
+
+  <footer class="app-footer">
+    <p>&copy; 2025 Criminal Record Management System &mdash; All rights reserved. Confidential.</p>
+  </footer>
+
+</body>
+</html>

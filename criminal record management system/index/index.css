@@ -1,0 +1,179 @@
+/* ===================== RESET ===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===================== LOGIN BODY ===================== */
+body.login-body {
+  font-family: 'Source Sans 3', sans-serif;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* 🔴 PASTE YOUR BACKGROUND IMAGE URL HERE */
+  background: url("YOUR-IMAGE-LINK-HERE.jpg") no-repeat center center/cover;
+  position: relative;
+}
+
+/* ===================== OVERLAY ===================== */
+.login-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(2, 6, 23, 0.85);
+  top: 0;
+  left: 0;
+}
+
+/* ===================== CONTAINER ===================== */
+.login-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+}
+
+/* ===================== BRAND ===================== */
+.login-brand {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  color: #38bdf8;
+}
+
+.brand-shield {
+  font-size: 28px;
+  margin-right: 10px;
+}
+
+.brand-title {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.brand-sub {
+  display: block;
+  font-size: 25px;
+  color: #94a3b8;
+}
+
+/* ===================== LOGIN CARD ===================== */
+.login-card {
+  background: rgba(2, 6, 23, 0.8);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+}
+
+/* ===================== HEADINGS ===================== */
+.login-heading {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 22px;
+  margin-bottom: 5px;
+  color: white
+}
+
+.login-sub {
+  font-size: 13px;
+  color: #94a3b8;
+  margin-bottom: 20px;
+}
+
+/* ===================== FORM ===================== */
+.login-form {
+  width: 100%;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  font-size: 13px;
+  color: #cbd5f5;
+  margin-bottom: 5px;
+  display: block;
+}
+
+/* Input wrapper */
+.input-wrap {
+  display: flex;
+  align-items: center;
+  background: #0f172a;
+  border-radius: 6px;
+  border: 1px solid #1e293b;
+  padding: 8px;
+}
+
+/* Icon */
+.input-icon {
+  margin-right: 8px;
+  color: #64748b;
+}
+
+/* Input */
+.input-wrap input {
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #e2e8f0;
+  width: 100%;
+  font-size: 14px;
+}
+
+.input-wrap input::placeholder {
+  color: #64748b;
+}
+
+/* Focus effect */
+.input-wrap:focus-within {
+  border-color: #38bdf8;
+  box-shadow: 0 0 5px rgba(56, 189, 248, 0.4);
+}
+
+/* ===================== BUTTON ===================== */
+.btn-primary {
+  background: #38bdf8;
+  color: #020617;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  width: 100%;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #0ea5e9;
+}
+
+.btn-full {
+  margin-top: 10px;
+}
+
+/* ===================== FOOTER ===================== */
+.login-footer {
+  margin-top: 15px;
+  font-size: 11px;
+  text-align: center;
+  color: #64748b;
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 480px) {
+  .login-container {
+    padding: 10px;
+  }
+
+  .login-card {
+    padding: 20px;
+  }
+}

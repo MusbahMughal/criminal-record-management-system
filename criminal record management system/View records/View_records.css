@@ -1,0 +1,290 @@
+/* ===================== RESET ===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===================== BODY ===================== */
+body.app-body {
+  font-family: 'Source Sans 3', sans-serif;
+  background-color: #0f172a;
+  color: #e2e8f0;
+}
+
+/* ===================== NAVBAR ===================== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #020617;
+  padding: 15px 40px;
+  border-bottom: 1px solid #1e293b;
+}
+
+.nav-brand {
+  display: flex;
+  align-items: center;
+}
+
+.brand-shield {
+  color: #38bdf8;
+  font-size: 18px;
+  margin-right: 8px;
+}
+
+.nav-brand-name {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #38bdf8;
+}
+
+/* ===================== NAV LINKS ===================== */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #cbd5f5;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #38bdf8;
+}
+
+.nav-link.active {
+  color: #38bdf8;
+  border-bottom: 2px solid #38bdf8;
+}
+
+.nav-link.logout {
+  color: #f87171;
+}
+
+.nav-link.logout:hover {
+  color: #ef4444;
+}
+
+/* ===================== MAIN ===================== */
+.main-content {
+  padding: 30px 40px;
+}
+
+/* ===================== HEADER ===================== */
+.page-header {
+  margin-bottom: 20px;
+}
+
+.page-title {
+  font-size: 28px;
+  font-weight: 700;
+  font-family: 'Rajdhani', sans-serif;
+}
+
+.page-sub {
+  font-size: 14px;
+  color: #94a3b8;
+  margin-top: 5px;
+}
+
+/* ===================== TOOLBAR ===================== */
+.table-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.toolbar-label {
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+.btn-primary {
+  background: #38bdf8;
+  color: #020617;
+  padding: 8px 15px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #0ea5e9;
+}
+
+.btn-sm {
+  font-size: 13px;
+}
+
+/* ===================== TABLE ===================== */
+.table-wrap {
+  overflow-x: auto;
+  background: #020617;
+  border-radius: 10px;
+  padding: 15px;
+  border: 1px solid #1e293b;
+}
+
+.records-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.records-table th,
+.records-table td {
+  padding: 12px 10px;
+  text-align: left;
+}
+
+.records-table th {
+  background: #020617;
+  color: #38bdf8;
+  font-size: 13px;
+  text-transform: uppercase;
+  border-bottom: 1px solid #1e293b;
+}
+
+.records-table td {
+  border-bottom: 1px solid #1e293b;
+  font-size: 14px;
+}
+
+.records-table tr:hover {
+  background: rgba(56, 189, 248, 0.05);
+}
+
+/* ===================== BADGES ===================== */
+.badge {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.badge.wanted {
+  background: rgba(248, 113, 113, 0.2);
+  color: #f87171;
+}
+
+.badge.arrested {
+  background: rgba(34, 197, 94, 0.2);
+  color: #22c55e;
+}
+
+.badge.released {
+  background: rgba(250, 204, 21, 0.2);
+  color: #facc15;
+}
+
+/* ===================== ACTION BUTTONS ===================== */
+.action-btns {
+  display: flex;
+  gap: 8px;
+}
+
+.tbl-btn {
+  text-decoration: none;
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.tbl-btn.view {
+  background: #38bdf8;
+  color: #020617;
+}
+
+.tbl-btn.view:hover {
+  background: #0ea5e9;
+}
+
+.tbl-btn.edit {
+  background: #facc15;
+  color: #020617;
+}
+
+.tbl-btn.edit:hover {
+  background: #eab308;
+}
+
+.tbl-btn.delete {
+  background: #f87171;
+  color: #020617;
+}
+
+.tbl-btn.delete:hover {
+  background: #ef4444;
+}
+
+/* ===================== PAGINATION ===================== */
+.pagination {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.page-btn {
+  display: inline-block;
+  margin: 0 5px;
+  padding: 6px 12px;
+  border-radius: 5px;
+  background: #020617;
+  color: #cbd5f5;
+  text-decoration: none;
+  border: 1px solid #1e293b;
+}
+
+.page-btn:hover {
+  background: #38bdf8;
+  color: #020617;
+}
+
+.page-btn.active {
+  background: #38bdf8;
+  color: #020617;
+}
+
+.page-ellipsis {
+  margin: 0 5px;
+  color: #94a3b8;
+}
+
+/* ===================== FOOTER ===================== */
+.app-footer {
+  margin-top: 40px;
+  padding: 15px;
+  text-align: center;
+  font-size: 13px;
+  color: #94a3b8;
+  border-top: 1px solid #1e293b;
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .main-content {
+    padding: 20px;
+  }
+
+  .table-toolbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

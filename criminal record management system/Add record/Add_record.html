@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CRMS | Add Record</title>
+  <link rel="stylesheet" href="./Add_record.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet" />
+</head>
+<body class="app-body">
+
+  <!-- ===================== NAVIGATION BAR ===================== -->
+  <nav class="navbar">
+    <div class="nav-brand">
+      <span class="brand-shield small">&#9632;</span>
+      <span class="nav-brand-name">CRMS</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="../dashboard/dashboard.html" class="nav-link">Home</a></li>
+      <li><a href="../Add record/Add_record.html" class="nav-link active">Add Record</a></li>
+      <li><a href="../View records/View_records.html" class="nav-link">View Records</a></li>
+      <li><a href="../Search/Search.html" class="nav-link">Search</a></li>
+      <li><a href="../index/index.html" class="nav-link logout">Logout</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===================== MAIN CONTENT ===================== -->
+  <main class="main-content">
+
+    <!-- Page header -->
+    <div class="page-header">
+      <h1 class="page-title">Add Criminal Record</h1>
+      <p class="page-sub">Fill in all fields accurately. Submitted data is stored in the system.</p>
+    </div>
+
+    <!-- Add record form card -->
+    <div class="form-card">
+
+      <!-- NOTE: action="" is empty — no server-side processing in this demo -->
+      <form action="#" method="post" class="record-form">
+
+        <!-- Row 1: Full Name + CNIC -->
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" name="fullname" placeholder="e.g. Ali Hassan Khan" required />
+          </div>
+          <div class="form-group">
+            <label for="cnic">CNIC / ID Number</label>
+            <input type="text" id="cnic" name="cnic" placeholder="e.g. 42201-1234567-1" required />
+          </div>
+        </div>
+
+        <!-- Row 2: Crime Type + Date of Crime -->
+        <div class="form-row">
+          <div class="form-group">
+            <label for="crime">Crime Type</label>
+            <select id="crime" name="crime" required>
+              <option value="" disabled selected>Select crime type...</option>
+              <option>Robbery</option>
+              <option>Murder</option>
+              <option>Drug Trafficking</option>
+              <option>Fraud / Cybercrime</option>
+              <option>Kidnapping</option>
+              <option>Assault</option>
+              <option>Terrorism</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="date">Date of Crime</label>
+            <input type="date" id="date" name="date" required />
+          </div>
+        </div>
+
+        <!-- Row 3: Address (full width) -->
+        <div class="form-group full-width">
+          <label for="address">Last Known Address</label>
+          <textarea id="address" name="address" rows="3" placeholder="House #, Street, City, Province" required></textarea>
+        </div>
+
+        <!-- Row 4: Status + Photo URL -->
+        <div class="form-row">
+          <div class="form-group">
+            <label for="status">Status</label>
+            <select id="status" name="status" required>
+              <option value="" disabled selected>Select status...</option>
+              <option value="wanted">Wanted</option>
+              <option value="arrested">Arrested</option>
+              <option value="released">Released</option>
+              <option value="deceased">Deceased</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <!-- ============================================================
+                 CRIMINAL PHOTO FIELD
+                 In a real system, use type="file" for upload.
+                 Here we accept a URL string for demo purposes.
+                 ============================================================ -->
+            <label for="photo">Photo URL <span class="optional">(optional)</span></label>
+            <input type="url" id="photo" name="photo" placeholder="https://example.com/photo.jpg" />
+          </div>
+        </div>
+
+        <!-- Form actions -->
+        <div class="form-actions">
+          <button type="reset" class="btn-secondary">Clear Form</button>
+          <button type="submit" class="btn-primary">Submit Record &rarr;</button>
+        </div>
+
+      </form>
+    </div>
+
+  </main>
+
+  <footer class="app-footer">
+    <p>&copy; 2025 Criminal Record Management System &mdash; All rights reserved. Confidential.</p>
+  </footer>
+
+</body>
+</html>

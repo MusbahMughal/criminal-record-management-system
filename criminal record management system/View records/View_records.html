@@ -1,0 +1,228 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CRMS | View Records</title>
+  <link rel="stylesheet" href="./View_records.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet" />
+</head>
+<body class="app-body">
+
+  <!-- ===================== NAVIGATION BAR ===================== -->
+  <nav class="navbar">
+    <div class="nav-brand">
+      <span class="brand-shield small">&#9632;</span>
+      <span class="nav-brand-name">CRMS</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="../dashboard/dashboard.html" class="nav-link">Home</a></li>
+      <li><a href="../Add record/Add_record.html" class="nav-link">Add Record</a></li>
+      <li><a href="../View records/View_records.html" class="nav-link active">View Records</a></li>
+      <li><a href="../Search/Search.html" class="nav-link">Search</a></li>
+      <li><a href="../index/index.html" class="nav-link logout">Logout</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===================== MAIN CONTENT ===================== -->
+  <main class="main-content">
+
+    <!-- Page header -->
+    <div class="page-header">
+      <h1 class="page-title">Criminal Records</h1>
+      <p class="page-sub">All registered records in the system. Total: <strong>1,284</strong> entries.</p>
+    </div>
+
+    <!-- Table toolbar -->
+    <div class="table-toolbar">
+      <span class="toolbar-label">Showing 10 of 1,284 records</span>
+      <a href="add_record.html" class="btn-primary btn-sm">+ Add New Record</a>
+    </div>
+
+    <!-- Records table -->
+    <div class="table-wrap">
+      <table class="records-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Full Name</th>
+            <th>CNIC / ID</th>
+            <th>Crime Type</th>
+            <th>Date of Crime</th>
+            <th>Address</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Row 1 -->
+          <tr>
+            <td>001</td>
+            <td>Ali Hassan Khan</td>
+            <td>42201-1234567-1</td>
+            <td>Robbery</td>
+            <td>12 Jan 2024</td>
+            <td>Karachi, Sindh</td>
+            <td><span class="badge wanted">Wanted</span></td>
+            <td class="action-btns">
+              <a href="#" class="tbl-btn view">View</a>
+              <a href="#" class="tbl-btn edit">Edit</a>
+              <a href="#" class="tbl-btn delete">Delete</a>
+            </td>
+          </tr>
+          <!-- Row 2 -->
+          <tr>
+            <td>002</td>
+            <td>Sana Mirza</td>
+            <td>35202-9876543-2</td>
+            <td>Fraud / Cybercrime</td>
+            <td>3 Mar 2024</td>
+            <td>Lahore, Punjab</td>
+            <td><span class="badge arrested">Arrested</span></td>
+            <td class="action-btns">
+              <a href="#" class="tbl-btn view">View</a>
+              <a href="#" class="tbl-btn edit">Edit</a>
+              <a href="#" class="tbl-btn delete">Delete</a>
+            </td>
+          </tr>
+          <!-- Row 3 -->
+          <tr>
+            <td>003</td>
+            <td>Tariq Mahmood</td>
+            <td>61101-3456789-3</td>
+            <td>Drug Trafficking</td>
+            <td>19 Apr 2023</td>
+            <td>Peshawar, KPK</td>
+            <td><span class="badge wanted">Wanted</span></td>
+            <td class="action-btns">
+              <a href="#" class="tbl-btn view">View</a>
+              <a href="#" class="tbl-btn edit">Edit</a>
+              <a href="#" class="tbl-btn delete">Delete</a>
+            </td>
+          </tr>
+          <!-- Row 4 -->
+          <tr>
+            <td>004</td>
+            <td>Nadia Farooq</td>
+            <td>54400-7654321-4</td>
+            <td>Murder</td>
+            <td>8 Jun 2022</td>
+            <td>Islamabad</td>
+            <td><span class="badge arrested">Arrested</span></td>
+            <td class="action-btns">
+              <a href="#" class="tbl-btn view">View</a>
+              <a href="#" class="tbl-btn edit">Edit</a>
+              <a href="#" class="tbl-btn delete">Delete</a>
+            </td>
+          </tr>
+          <!-- Row 5 -->
+          <tr>
+            <td>005</td>
+            <td>Usman Ghani</td>
+            <td>50202-1122334-5</td>
+            <td>Assault</td>
+            <td>29 Aug 2023</td>
+            <td>Rawalpindi, Punjab</td>
+            <td><span class="badge released">Released</span></td>
+            <td class="action-btns">
+              <a href="#" class="tbl-btn view">View</a>
+              <a href="#" class="tbl-btn edit">Edit</a>
+              <a href="#" class="tbl-btn delete">Delete</a>
+            </td>
+          </tr>
+          <!-- Row 6 -->
+          <tr>
+            <td>006</td>
+            <td>Farah Noor</td>
+            <td>42301-5566778-6</td>
+            <td>Kidnapping</td>
+            <td>14 Nov 2023</td>
+            <td>Hyderabad, Sindh</td>
+            <td><span class="badge wanted">Wanted</span></td>
+            <td class="action-btns">
+              <a href="#" class="tbl-btn view">View</a>
+              <a href="#" class="tbl-btn edit">Edit</a>
+              <a href="#" class="tbl-btn delete">Delete</a>
+            </td>
+          </tr>
+          <!-- Row 7 -->
+          <tr>
+            <td>007</td>
+            <td>Bilal Raza</td>
+            <td>38401-2233445-7</td>
+            <td>Terrorism</td>
+            <td>2 Feb 2022</td>
+            <td>Quetta, Balochistan</td>
+            <td><span class="badge arrested">Arrested</span></td>
+            <td class="action-btns">
+              <a href="#" class="tbl-btn view">View</a>
+              <a href="#" class="tbl-btn edit">Edit</a>
+              <a href="#" class="tbl-btn delete">Delete</a>
+            </td>
+          </tr>
+          <!-- Row 8 -->
+          <tr>
+            <td>008</td>
+            <td>Hina Qureshi</td>
+            <td>42101-9988776-8</td>
+            <td>Robbery</td>
+            <td>21 Sep 2024</td>
+            <td>Karachi, Sindh</td>
+            <td><span class="badge arrested">Arrested</span></td>
+            <td class="action-btns">
+              <a href="#" class="tbl-btn view">View</a>
+              <a href="#" class="tbl-btn edit">Edit</a>
+              <a href="#" class="tbl-btn delete">Delete</a>
+            </td>
+          </tr>
+          <!-- Row 9 -->
+          <tr>
+            <td>009</td>
+            <td>Kamran Sheikh</td>
+            <td>37405-3344556-9</td>
+            <td>Drug Trafficking</td>
+            <td>5 Dec 2023</td>
+            <td>Faisalabad, Punjab</td>
+            <td><span class="badge released">Released</span></td>
+            <td class="action-btns">
+              <a href="#" class="tbl-btn view">View</a>
+              <a href="#" class="tbl-btn edit">Edit</a>
+              <a href="#" class="tbl-btn delete">Delete</a>
+            </td>
+          </tr>
+          <!-- Row 10 -->
+          <tr>
+            <td>010</td>
+            <td>Zara Iqbal</td>
+            <td>42501-6677889-0</td>
+            <td>Fraud / Cybercrime</td>
+            <td>17 Jul 2024</td>
+            <td>Karachi, Sindh</td>
+            <td><span class="badge wanted">Wanted</span></td>
+            <td class="action-btns">
+              <a href="#" class="tbl-btn view">View</a>
+              <a href="#" class="tbl-btn edit">Edit</a>
+              <a href="#" class="tbl-btn delete">Delete</a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Pagination -->
+    <div class="pagination">
+     <a href="./criminal.html" class="nav-link">Home</a>
+    <a href="./add_record.html" class="nav-link active">Add Record</a>
+     <a href="./View Records.html" class="nav-link">View Records</a>
+      <a href="./search.html" class="nav-link">Search</a>
+ <a href="./search.html" class="nav-link logout">Logout</a>
+    </div>
+
+  </main>
+
+  <footer class="app-footer">
+    <p>&copy; 2025 Criminal Record Management System &mdash; All rights reserved. Confidential.</p>
+  </footer>
+
+</body>
+</html>
+"
